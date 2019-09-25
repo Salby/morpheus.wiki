@@ -1,6 +1,6 @@
 # MorpheusPageRoute
 
-The `MorpheusPageRoute` is used to create a Material Design [parent-child transition](https://material.io/design/navigation/navigation-transitions.html#hierarchical-transitions).
+`MorpheusPageRoute` is used to create a Material Design [parent-child transition](https://material.io/design/navigation/navigation-transitions.html#hierarchical-transitions).
 
 ## Basic usage
 
